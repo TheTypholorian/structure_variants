@@ -1,0 +1,8 @@
+{
+  "net.typho.big_shot_lib.api.NeoCommonInitializer": [
+    "net.typho.structure_variants.StructureVariants"
+  ],
+  "net.typho.big_shot_lib.api.client.NeoClientInitializer": [
+    "net.typho.structure_variants.client.StructureVariantsClient"
+  ]
+}
