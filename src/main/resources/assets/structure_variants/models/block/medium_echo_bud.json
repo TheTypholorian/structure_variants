@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "structure_variants:block/medium_echo_bud"
+  }
+}

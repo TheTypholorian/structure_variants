@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "structure_variants:block/echo_block"
+    }
+  }
+}

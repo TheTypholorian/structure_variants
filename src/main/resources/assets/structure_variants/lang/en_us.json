@@ -1,0 +1,8 @@
+{
+  "block.structure_variants.echo_block": "Echo Block",
+  "block.structure_variants.budding_echo_block": "Budding Echo Block",
+  "block.structure_variants.echo_cluster": "Echo Cluster",
+  "block.structure_variants.large_echo_bud": "Large Echo Bud",
+  "block.structure_variants.medium_echo_bud": "Medium Echo Bud",
+  "block.structure_variants.small_echo_bud": "Small Echo Bud"
+}

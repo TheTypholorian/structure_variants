@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "structure_variants:block/echo_cluster",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "structure_variants:block/echo_cluster",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "structure_variants:block/echo_cluster",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "structure_variants:block/echo_cluster",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "structure_variants:block/echo_cluster"
+    },
+    "facing=west": {
+      "model": "structure_variants:block/echo_cluster",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

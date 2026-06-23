@@ -1,0 +1,126 @@
+{
+  "block.echo_block.break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      "structure_variants:block/echo/break1",
+      "structure_variants:block/echo/break2",
+      "structure_variants:block/echo/break3"
+    ]
+  },
+  "block.echo_block.chime": {
+    "subtitle": "subtitles.block.structure_variants.echo_block.chime",
+    "sounds": [
+      {
+        "name": "structure_variants:block/echo/shimmer1",
+        "volume": 0.2
+      }
+    ]
+  },
+  "block.echo_block.fall": {
+    "subtitle": "subtitles.block.generic.fall",
+    "sounds": [
+      "structure_variants:block/echo/step1",
+      "structure_variants:block/echo/step2",
+      "structure_variants:block/echo/step3",
+      "structure_variants:block/echo/step4"
+    ]
+  },
+  "block.echo_block.hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "structure_variants:block/echo/step1",
+      "structure_variants:block/echo/step2",
+      "structure_variants:block/echo/step3",
+      "structure_variants:block/echo/step4"
+    ]
+  },
+  "block.echo_block.place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      "structure_variants:block/echo/place1",
+      "structure_variants:block/echo/place2",
+      "structure_variants:block/echo/place3"
+    ]
+  },
+  "block.echo_block.resonate": {
+    "subtitle": "subtitles.block.structure_variants.echo_block.resonate",
+    "sounds": [
+      {
+        "attenuation_distance": 48,
+        "name": "structure_variants:block/echo/resonate1"
+      }
+    ]
+  },
+  "block.echo_block.step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "structure_variants:block/echo/step1",
+      "structure_variants:block/echo/step2",
+      "structure_variants:block/echo/step3",
+      "structure_variants:block/echo/step4"
+    ]
+  },
+  "block.echo_cluster.break": {
+    "subtitle": "subtitles.block.generic.break",
+    "sounds": [
+      {
+        "name": "structure_variants:block/echo/break1",
+        "pitch": 0.8,
+        "volume": 0.8
+      },
+      {
+        "name": "structure_variants:block/echo/break2",
+        "pitch": 0.8,
+        "volume": 0.8
+      },
+      {
+        "name": "structure_variants:block/echo/break3",
+        "pitch": 0.8,
+        "volume": 0.8
+      }
+    ]
+  },
+  "block.echo_cluster.fall": {
+    "subtitle": "subtitles.block.generic.fall",
+    "sounds": [
+      "structure_variants:block/echo/break1",
+      "structure_variants:block/echo/break2",
+      "structure_variants:block/echo/break3"
+    ]
+  },
+  "block.echo_cluster.hit": {
+    "subtitle": "subtitles.block.generic.hit",
+    "sounds": [
+      "structure_variants:block/echo/step1",
+      "structure_variants:block/echo/step2",
+      "structure_variants:block/echo/step3",
+      "structure_variants:block/echo/step4"
+    ]
+  },
+  "block.echo_cluster.place": {
+    "subtitle": "subtitles.block.generic.place",
+    "sounds": [
+      {
+        "name": "structure_variants:block/echo/place1",
+        "volume": 0.9
+      },
+      {
+        "name": "structure_variants:block/echo/place2",
+        "volume": 0.9
+      },
+      {
+        "name": "structure_variants:block/echo/place3",
+        "volume": 0.9
+      }
+    ]
+  },
+  "block.echo_cluster.step": {
+    "subtitle": "subtitles.block.generic.footsteps",
+    "sounds": [
+      "structure_variants:block/echo/step1",
+      "structure_variants:block/echo/step2",
+      "structure_variants:block/echo/step3",
+      "structure_variants:block/echo/step4"
+    ]
+  }
+}

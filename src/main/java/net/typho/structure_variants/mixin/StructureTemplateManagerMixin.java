@@ -41,11 +41,11 @@ public class StructureTemplateManagerMixin {
     private void tryLoad(
             Identifier id,
             CallbackInfoReturnable<StructureTemplate> cir,
-            @Local Optional<StructureTemplate> template
+            @Local Optional<StructureTemplate> loaded
     ) {
         StructureTemplateManager manager = (StructureTemplateManager) (Object) this;
 
-        template.ifPresent(template1 -> {
+        loaded.ifPresent(template1 -> {
             ((StructureTemplateExtension) template1).setStructure_templates$delegateGetter(manager::get);
             ((StructureTemplateExtension) template1).setStructure_templates$id(id);
         });

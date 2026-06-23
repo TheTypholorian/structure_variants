@@ -13,6 +13,14 @@
     "sources": "https://github.com/TheTypholorian/structureVariants/"
   },
   "icon": "icon.png",
+  "entrypoints": {
+    "main": [
+      {
+        "adapter": "kotlin",
+        "value": "net.typho.structure_variants.StructureVariants"
+      }
+    ]
+  },
   "depends": {
     "fabric-api": "*",
     "minecraft": "${minecraft_version_range}",

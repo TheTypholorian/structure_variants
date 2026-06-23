@@ -1,0 +1,10 @@
+{
+  "values": [
+    "structure_variants:echo_cluster",
+    "structure_variants:small_echo_bud",
+    "structure_variants:medium_echo_bud",
+    "structure_variants:large_echo_bud",
+    "structure_variants:echo_block",
+    "structure_variants:budding_echo_block"
+  ]
+}

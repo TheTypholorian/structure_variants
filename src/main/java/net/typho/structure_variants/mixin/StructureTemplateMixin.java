@@ -9,7 +9,6 @@ import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructurePlaceSettings;
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureTemplate;
 import net.typho.structure_variants.StructureTemplateExtension;
-import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Unique;
@@ -54,14 +53,14 @@ public class StructureTemplateMixin implements StructureTemplateExtension {
             at = @At("HEAD"),
             cancellable = true
     )
-    private void placeInWorld(ServerLevelAccessor level, BlockPos offset, BlockPos pos, StructurePlaceSettings settings, RandomSource random, int flags, CallbackInfoReturnable<Boolean> cir) {
+    private void placeInWorld(ServerLevelAccessor level, BlockPos position, BlockPos referencePos, StructurePlaceSettings settings, RandomSource random, int updateMode, CallbackInfoReturnable<Boolean> cir) {
         if (settings.getBoundingBox() != null) {
             Holder<Biome> biome = level.getBiome(settings.getBoundingBox().getCenter());
             Identifier delegateId = Identifier.of("structure_variants", biome.unwrapKey().orElseThrow().identifier().getPath() + "/" + structure_templates$id.getPath());
             System.err.println("Looking for " + delegateId);
             Optional<StructureTemplate> delegate = structure_templates$delegateGetter.apply(delegateId);
             System.err.println("Got " + delegate);
-            delegate.ifPresent(structureTemplate -> cir.setReturnValue(structureTemplate.placeInWorld(level, offset, pos, settings, random, flags)));
+            delegate.ifPresent(structureTemplate -> cir.setReturnValue(structureTemplate.placeInWorld(level, position, referencePos, settings, random, updateMode)));
         } else {
             System.err.println("No bounding box");
         }
